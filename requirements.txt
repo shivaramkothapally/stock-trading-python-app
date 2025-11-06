@@ -1,0 +1,8 @@
+requests
+openai
+dotenv
+csv
+schedule
+time
+datetime
+snowflake-connector-python
